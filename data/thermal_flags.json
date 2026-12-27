@@ -1,0 +1,121 @@
+{
+ "laptop_run1_D25": {
+  "ref": false,
+  "trial0": false,
+  "trial1": false,
+  "trial2": false,
+  "trial3": false,
+  "naive_any": 0
+ },
+ "laptop_run1_D100": {
+  "ref": false,
+  "trial0": false,
+  "trial1": false,
+  "trial2": false,
+  "trial3": false,
+  "naive_any": 0
+ },
+ "laptop_run1_B_flagged": 0,
+ "laptop_rerun_D25": {
+  "ref": true,
+  "trial0": false,
+  "trial1": false,
+  "trial2": true,
+  "trial3": true,
+  "naive_any": 0
+ },
+ "laptop_rerun_D100": {
+  "ref": false,
+  "trial0": false,
+  "trial1": false,
+  "trial2": false,
+  "trial3": false,
+  "naive_any": 0
+ },
+ "t4_s2_D25": {
+  "ref": false,
+  "trial0": false,
+  "trial1": false,
+  "trial2": false,
+  "trial3": false,
+  "naive_any": 0
+ },
+ "t4_s2_D100": {
+  "ref": false,
+  "trial0": false,
+  "trial1": false,
+  "trial2": false,
+  "trial3": true,
+  "naive_any": 0
+ },
+ "t4_s2_B_flagged": 0,
+ "t4_s1_D25": {
+  "ref": false,
+  "trial0": false,
+  "trial1": false,
+  "trial2": false,
+  "trial3": false,
+  "naive_any": 0
+ },
+ "t4_s1_D100": {
+  "ref": false,
+  "trial0": false,
+  "trial1": false,
+  "trial2": false,
+  "trial3": false,
+  "naive_any": 0
+ },
+ "t4_s1_B_flagged": 0,
+ "laptop_run1_E_q15": "0/28 windows flagged",
+ "laptop_run1_E_q3": "0/28 windows flagged",
+ "t4_s2_E_q15": "0/28 windows flagged",
+ "t4_s2_E_q3": "0/28 windows flagged",
+ "laptop_rerun_G_q15_16": [
+  false,
+  false,
+  false,
+  false
+ ],
+ "laptop_rerun_G_q15_64": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "laptop_rerun_G_q3_16": [
+  false,
+  false,
+  false,
+  false
+ ],
+ "laptop_rerun_G_q3_64": [
+  false,
+  false,
+  false,
+  false
+ ],
+ "t4_s2_G_q15_16": [
+  false,
+  false,
+  false,
+  false
+ ],
+ "t4_s2_G_q15_64": [
+  false,
+  false,
+  false,
+  false
+ ],
+ "t4_s2_G_q3_16": [
+  false,
+  false,
+  false,
+  false
+ ],
+ "t4_s2_G_q3_64": [
+  false,
+  false,
+  false,
+  false
+ ]
+}

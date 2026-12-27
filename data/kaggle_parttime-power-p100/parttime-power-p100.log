@@ -1,0 +1,48 @@
+[{"stream_name":"stderr","time":5.84487451,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.844922593,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.617765336,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.617789137,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.61779368,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.617797353,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.170423695,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.170458096,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.170463016,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.170466617,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.245606431,"data":"0, Tesla T4, 580.178.04, 7.5, 70.00 W\n"}
+,{"stream_name":"stdout","time":8.24563402,"data":"1, Tesla T4, 580.178.04, 7.5, 70.00 W\n"}
+,{"stream_name":"stdout","time":8.245638889,"data":"\n"}
+,{"stream_name":"stdout","time":8.245642173,"data":"0, Tesla T4, 580.178.04, 7.5, 70.00 W\n"}
+,{"stream_name":"stdout","time":8.245645389,"data":"1, Tesla T4, 580.178.04, 7.5, 70.00 W\n"}
+,{"stream_name":"stdout","time":8.245648673,"data":"\n"}
+,{"stream_name":"stderr","time":8.471719386,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":8.472267948,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":8.472278698,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":8.472300517,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":8.472309211,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":8.472313674,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":8.472317659,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":8.472321129000001,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":8.472324679,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":8.472335547,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":8.472342807,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":8.47234532,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":8.472356333,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":8.472358922,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":8.472361177,"data":"/tmp/ipykernel_23/936003950.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":8.472363602,"data":"     18     info[\"aborted\"] = f\"wrong device: got {name!r}, wanted {EXPECT!r}; nothing measured\"\n"}
+,{"stream_name":"stderr","time":8.472366062,"data":"     19     json.dump(info, open(OUT / \"session.json\", \"w\"), indent=1)\n"}
+,{"stream_name":"stderr","time":8.472368565,"data":"---\u003e 20     raise RuntimeError(info[\"aborted\"])\n"}
+,{"stream_name":"stderr","time":8.472370937,"data":"     21 json.dump(info, open(OUT / \"session.json\", \"w\"), indent=1)\n"}
+,{"stream_name":"stderr","time":8.472373296,"data":"     22 print(\"device gate passed:\", name)\n"}
+,{"stream_name":"stderr","time":8.472375587,"data":"\n"}
+,{"stream_name":"stderr","time":8.472377789,"data":"RuntimeError: wrong device: got 'Tesla T4', wanted 'P100'; nothing measured\n"}
+,{"stream_name":"stderr","time":8.472380072,"data":"\n"}
+,{"stream_name":"stderr","time":10.610488188,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10.610523239,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10.74719087,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10.747214405,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11.534357086,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":11.605095346,"data":"[NbConvertApp] Writing 46906 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":14.015320962,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":14.504362152,"data":"[NbConvertApp] Writing 398410 bytes to __results__.html\n"}
+]

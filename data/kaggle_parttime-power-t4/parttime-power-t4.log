@@ -1,0 +1,224 @@
+[{"stream_name":"stderr","time":8.205240507,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.205284813,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.208079008,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.208107471,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.208112186,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.208115913,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.820571254,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.820608866,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.820614729,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.820619189,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.041244712,"data":"0, Tesla T4, 580.178.04, 7.5, 70.00 W\n"}
+,{"stream_name":"stdout","time":11.041269662,"data":"1, Tesla T4, 580.178.04, 7.5, 70.00 W\n"}
+,{"stream_name":"stdout","time":11.041274102,"data":"\n"}
+,{"stream_name":"stdout","time":11.041277743,"data":"0, Tesla T4, 580.178.04, 7.5, 70.00 W\n"}
+,{"stream_name":"stdout","time":11.041282074,"data":"1, Tesla T4, 580.178.04, 7.5, 70.00 W\n"}
+,{"stream_name":"stdout","time":11.04128608,"data":"\n"}
+,{"stream_name":"stdout","time":11.041289435,"data":"device gate passed: Tesla T4\n"}
+,{"stream_name":"stdout","time":14.00863531,"data":"\n"}
+,{"stream_name":"stdout","time":14.008667701,"data":"pynvml ok\n"}
+,{"stream_name":"stdout","time":2039.301610967,"data":"A: {\"pd\": {\"A1_ms\": 101.103439, \"A2_ms\": 102.515568}, \"inst\": {\"A1_ms\": 101.1610715, \"A2_ms\": 102.72067}} Tu 101.0\n"}
+,{"stream_name":"stdout","time":2039.301660195,"data":"B f=0.667 {'pd': [(181.5, 86.5), (156.5, 98.0)], 'inst': [(452.0, 48.0), (155.0, 127.5)]}\n"}
+,{"stream_name":"stdout","time":2039.30167016,"data":"B f=0.750 {'pd': [(202.0, 59.5), (172.5, 41.0)], 'inst': [(26.5, 103.5), (742.0, 15.0)]}\n"}
+,{"stream_name":"stdout","time":2039.301673807,"data":"B f=0.800 {'pd': [(137.5, 102.0), (105.5, 37.0)], 'inst': [(140.5, 96.5), (139.0, 16.0)]}\n"}
+,{"stream_name":"stdout","time":2039.301677057,"data":"B f=1.200 {'pd': [(36.0, 45.5), (93.5, 79.0)], 'inst': [(872.0, 49.0), (572.0, 76.0)]}\n"}
+,{"stream_name":"stdout","time":2039.301680189,"data":"B f=1.250 {'pd': [(96.0, 83.5), (153.5, 54.0)], 'inst': [(156.5, 49.0), (1042.0, 48.0)]}\n"}
+,{"stream_name":"stdout","time":2039.301683265,"data":"B f=1.333 {'pd': [(105.5, 84.0), (170.5, 51.0)], 'inst': [(173.5, 44.5), (29.0, 51.0)]}\n"}
+,{"stream_name":"stdout","time":2039.301686391,"data":"D 25.0 {'delays': 0, 'delay_ms': 12.625, 'n_naive': 32, 'n_per_trial': [200, 200, 200, 200], 'n_ref': 400, 'skip_s': 0.101, 'ctr': [[2817112750123, 129387531], [2827128239317, 130047927]]}\n"}
+,{"stream_name":"stdout","time":2039.30169063,"data":"D 100.0 {'delays': 0, 'delay_ms': 12.625, 'n_naive': 32, 'n_per_trial': [50, 50, 50, 50], 'n_ref': 100, 'skip_s': 0.101, 'ctr': [[2889878979852, 133527019], [2899889156091, 134182567]]}\n"}
+,{"stream_name":"stdout","time":2039.301703114,"data":"square stages done\n"}
+,{"stream_name":"stdout","time":2039.301705876,"data":"\n"}
+,{"stream_name":"stdout","time":2039.301708167,"data":"\n"}
+,{"stream_name":"stdout","time":2039.3017105,"data":"square stages took 33.8 min\n"}
+,{"stream_name":"stdout","time":2039.499954551,"data":"7.5\n"}
+,{"stream_name":"stdout","time":2039.49998265,"data":"7.5\n"}
+,{"stream_name":"stdout","time":2039.499988139,"data":"\n"}
+,{"stream_name":"stdout","time":2052.440389467,"data":"\n"}
+,{"stream_name":"stdout","time":2056.02783712,"data":"\n"}
+,{"stream_name":"stdout","time":2056.027875717,"data":"a4d880fd5c7f88713ded6db9f0111893bd78afa6\n"}
+,{"stream_name":"stdout","time":2056.027880703,"data":"\n"}
+,{"stream_name":"stdout","time":2077.098695617,"data":"/usr/local/nvidia/lib64/libcuda.so.1\n"}
+,{"stream_name":"stdout","time":2077.09872587,"data":"/usr/local/nvidia/lib64/libcuda.so.580.178.04\n"}
+,{"stream_name":"stdout","time":2077.098732229,"data":"/usr/local/nvidia/lib64/libcuda.so\n"}
+,{"stream_name":"stdout","time":2077.098737193,"data":"/usr/local/cuda-13.0/compat/libcuda.so.580.126.20\n"}
+,{"stream_name":"stdout","time":2077.098741907,"data":"/usr/local/cuda-13.0/compat/libcuda.so.1\n"}
+,{"stream_name":"stdout","time":2077.098747278,"data":"/usr/local/cuda-13.0/compat/libcuda.so\n"}
+,{"stream_name":"stdout","time":2077.098751999,"data":"\n"}
+,{"stream_name":"stdout","time":2077.09875619,"data":"\n"}
+,{"stream_name":"stdout","time":2077.098760477,"data":"STDERR ln: failed to create symbolic link '/usr/local/cuda/lib64/stubs/libcuda.so': Read-only file system\n"}
+,{"stream_name":"stdout","time":2077.098765142,"data":"\n"}
+,{"stream_name":"stdout","time":2077.09876925,"data":"\n"}
+,{"stream_name":"stdout","time":2077.098773397,"data":"STDERR ln: failed to create symbolic link '/usr/local/cuda/targets/x86_64-linux/lib/stubs/libcuda.so': Read-only file system\n"}
+,{"stream_name":"stdout","time":2077.098778203,"data":"\n"}
+,{"stream_name":"stdout","time":2083.07376444,"data":"-- The C compiler identification is GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":2083.073804007,"data":"-- The CXX compiler identification is GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":2083.073809465,"data":"-- Detecting C compiler ABI info\n"}
+,{"stream_name":"stdout","time":2083.073828185,"data":"-- Detecting C compiler ABI info - done\n"}
+,{"stream_name":"stdout","time":2083.07383389,"data":"-- Check for working C compiler: /usr/bin/cc - skipped\n"}
+,{"stream_name":"stdout","time":2083.073839644,"data":"-- Detecting C compile features\n"}
+,{"stream_name":"stdout","time":2083.073844904,"data":"-- Detecting C compile features - done\n"}
+,{"stream_name":"stdout","time":2083.073850061,"data":"-- Detecting CXX compiler ABI info\n"}
+,{"stream_name":"stdout","time":2083.073854457,"data":"-- Detecting CXX compiler ABI info - done\n"}
+,{"stream_name":"stdout","time":2083.073858839,"data":"-- Check for working CXX compiler: /usr/bin/c++ - skipped\n"}
+,{"stream_name":"stdout","time":2083.07386315,"data":"-- Detecting CXX compile features\n"}
+,{"stream_name":"stdout","time":2083.073867505,"data":"-- Detecting CXX compile features - done\n"}
+,{"stream_name":"stdout","time":2083.073871898,"data":"-- llama.cpp version: 0.5.0-dev\n"}
+,{"stream_name":"stdout","time":2083.073881823,"data":"-- Found Git: /usr/bin/git (found version \"2.43.0\")\n"}
+,{"stream_name":"stdout","time":2083.073885279,"data":"-- The ASM compiler identification is GNU\n"}
+,{"stream_name":"stdout","time":2083.073888486,"data":"-- Found assembler: /usr/bin/cc\n"}
+,{"stream_name":"stdout","time":2083.07390242,"data":"-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n"}
+,{"stream_name":"stdout","time":2083.073904987,"data":"-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n"}
+,{"stream_name":"stdout","time":2083.073907386,"data":"-- Found Threads: TRUE\n"}
+,{"stream_name":"stdout","time":2083.073909939,"data":"-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF\n"}
+,{"stream_name":"stdout","time":2083.073913198,"data":"-- CMAKE_SYSTEM_PROCESSOR: x86_64\n"}
+,{"stream_name":"stdout","time":2083.073929206,"data":"-- GGML_SYSTEM_ARCH: x86\n"}
+,{"stream_name":"stdout","time":2083.073933614,"data":"-- Found OpenMP_C: -fopenmp (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":2083.073937899,"data":"-- Found OpenMP_CXX: -fopenmp (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":2083.073941739,"data":"-- Found OpenMP: TRUE (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":2083.073946069,"data":"-- Including CPU backend\n"}
+,{"stream_name":"stdout","time":2083.073949943,"data":"-- x86 detected\n"}
+,{"stream_name":"stdout","time":2083.073953421,"data":"-- Adding CPU backend variant ggml-cpu: -march=native \n"}
+,{"stream_name":"stdout","time":2083.073957154,"data":"-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include;/usr/local/cuda/targets/x86_64-linux/include/cccl (found version \"13.0.88\")\n"}
+,{"stream_name":"stdout","time":2083.073961166,"data":"-- CUDA Toolkit found\n"}
+,{"stream_name":"stdout","time":2083.073964603,"data":"-- The CUDA compiler identification is NVIDIA 13.0.88 with host compiler GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":2083.073968294,"data":"-- Detecting CUDA compiler ABI info\n"}
+,{"stream_name":"stdout","time":2083.073971717,"data":"-- Detecting CUDA compiler ABI info - done\n"}
+,{"stream_name":"stdout","time":2083.073975248,"data":"-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped\n"}
+,{"stream_name":"stdout","time":2083.073979039,"data":"-- Detecting CUDA compile features\n"}
+,{"stream_name":"stdout","time":2083.073982525,"data":"-- Detecting CUDA compile features - done\n"}
+,{"stream_name":"stdout","time":2083.073985995,"data":"-- Using CMAKE_CUDA_ARCHITECTURES=75 CMAKE_CUDA_ARCHITECTURES_NATIVE=75-real\n"}
+,{"stream_name":"stdout","time":2083.073989669,"data":"-- FlashAttention K-V type combinations: f16-f16;q4_0-q4_0;q8_0-q8_0;bf16-bf16\n"}
+,{"stream_name":"stdout","time":2083.073995097,"data":"-- Found NCCL: /usr/lib/x86_64-linux-gnu/libnccl.so\n"}
+,{"stream_name":"stdout","time":2083.074002672,"data":"-- CUDA host compiler is GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":2083.074005029,"data":"-- Including CUDA backend\n"}
+,{"stream_name":"stdout","time":2083.074007355,"data":"-- ggml version: 0.25.3\n"}
+,{"stream_name":"stdout","time":2083.074009647,"data":"-- ggml commit:  a4d880f\n"}
+,{"stream_name":"stdout","time":2083.074025337,"data":"-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version \"3.0.13\")\n"}
+,{"stream_name":"stdout","time":2083.074029773,"data":"-- Performing Test OPENSSL_VERSION_SUPPORTED\n"}
+,{"stream_name":"stdout","time":2083.074033942,"data":"-- Performing Test OPENSSL_VERSION_SUPPORTED - Success\n"}
+,{"stream_name":"stdout","time":2083.074037857,"data":"-- OpenSSL found: 3.0.13\n"}
+,{"stream_name":"stdout","time":2083.074041965,"data":"-- Generating embedded license file for target: llama-app\n"}
+,{"stream_name":"stdout","time":2083.074046116,"data":"-- Configuring done (5.1s)\n"}
+,{"stream_name":"stdout","time":2083.07404963,"data":"-- Generating done (0.5s)\n"}
+,{"stream_name":"stdout","time":2083.074057411,"data":"-- Build files have been written to: /kaggle/working/llama.cpp/build\n"}
+,{"stream_name":"stdout","time":2083.074061048,"data":"\n"}
+,{"stream_name":"stdout","time":3526.185314872,"data":"06.png\n"}
+,{"stream_name":"stdout","time":3526.185360581,"data":"      apple-splash-landscape-2732x2048.png\n"}
+,{"stream_name":"stdout","time":3526.185366851,"data":"      apple-splash-landscape-2778x1284.png\n"}
+,{"stream_name":"stdout","time":3526.185371599,"data":"      apple-splash-landscape-2796x1290.png\n"}
+,{"stream_name":"stdout","time":3526.185376408,"data":"      apple-splash-landscape-2868x1320.png\n"}
+,{"stream_name":"stdout","time":3526.185381261,"data":"      apple-splash-landscape-dark-1136x640.png\n"}
+,{"stream_name":"stdout","time":3526.185386816,"data":"      apple-splash-landscape-dark-1334x750.png\n"}
+,{"stream_name":"stdout","time":3526.185391611,"data":"      apple-splash-landscape-dark-2266x1488.png\n"}
+,{"stream_name":"stdout","time":3526.185396504,"data":"      apple-splash-landscape-dark-2360x1640.png\n"}
+,{"stream_name":"stdout","time":3526.185401505,"data":"      apple-splash-landscape-dark-2388x1668.png\n"}
+,{"stream_name":"stdout","time":3526.18540618,"data":"      apple-splash-landscape-dark-2532x1170.png\n"}
+,{"stream_name":"stdout","time":3526.18541103,"data":"      apple-splash-landscape-dark-2556x1179.png\n"}
+,{"stream_name":"stdout","time":3526.18541569,"data":"      apple-splash-landscape-dark-2622x1206.png\n"}
+,{"stream_name":"stdout","time":3526.185420583,"data":"      apple-splash-landscape-dark-2732x2048.png\n"}
+,{"stream_name":"stdout","time":3526.185425083,"data":"      apple-splash-landscape-dark-2778x1284.png\n"}
+,{"stream_name":"stdout","time":3526.185429583,"data":"      apple-splash-landscape-dark-2796x1290.png\n"}
+,{"stream_name":"stdout","time":3526.185434491,"data":"      apple-splash-landscape-dark-2868x1320.png\n"}
+,{"stream_name":"stdout","time":3526.185439035,"data":"      apple-splash-portrait-1170x2532.png\n"}
+,{"stream_name":"stdout","time":3526.185444106,"data":"      apple-splash-portrait-1179x2556.png\n"}
+,{"stream_name":"stdout","time":3526.185449374,"data":"      apple-splash-portrait-1206x2622.png\n"}
+,{"stream_name":"stdout","time":3526.185454251,"data":"      apple-splash-portrait-1284x2778.png\n"}
+,{"stream_name":"stdout","time":3526.185459099,"data":"      apple-splash-portrait-1290x2796.png\n"}
+,{"stream_name":"stdout","time":3526.185464183,"data":"      apple-splash-portrait-1320x2868.png\n"}
+,{"stream_name":"stdout","time":3526.185468906,"data":"      apple-splash-portrait-1488x2266.png\n"}
+,{"stream_name":"stdout","time":3526.185473439,"data":"      apple-splash-portrait-1640x2360.png\n"}
+,{"stream_name":"stdout","time":3526.185478089,"data":"      apple-splash-portrait-1668x2388.png\n"}
+,{"stream_name":"stdout","time":3526.185482703,"data":"      apple-splash-portrait-2048x2732.png\n"}
+,{"stream_name":"stdout","time":3526.185487317,"data":"      apple-splash-portrait-640x1136.png\n"}
+,{"stream_name":"stdout","time":3526.185491951,"data":"      apple-splash-portrait-750x1334.png\n"}
+,{"stream_name":"stdout","time":3526.185496923,"data":"      apple-splash-portrait-dark-1170x2532.png\n"}
+,{"stream_name":"stdout","time":3526.18550177,"data":"      apple-splash-portrait-dark-1179x2556.png\n"}
+,{"stream_name":"stdout","time":3526.18550633,"data":"      apple-splash-portrait-dark-1206x2622.png\n"}
+,{"stream_name":"stdout","time":3526.185511457,"data":"      apple-splash-portrait-dark-1284x2778.png\n"}
+,{"stream_name":"stdout","time":3526.185516705,"data":"      apple-splash-portrait-dark-1290x2796.png\n"}
+,{"stream_name":"stdout","time":3526.185531195,"data":"      apple-splash-portrait-dark-1320x2868.png\n"}
+,{"stream_name":"stdout","time":3526.185535473,"data":"      apple-splash-portrait-dark-1488x2266.png\n"}
+,{"stream_name":"stdout","time":3526.185539261,"data":"      apple-splash-portrait-dark-1640x2360.png\n"}
+,{"stream_name":"stdout","time":3526.185543125,"data":"      apple-splash-portrait-dark-1668x2388.png\n"}
+,{"stream_name":"stdout","time":3526.185546662,"data":"      apple-splash-portrait-dark-2048x2732.png\n"}
+,{"stream_name":"stdout","time":3526.185550293,"data":"      apple-splash-portrait-dark-640x1136.png\n"}
+,{"stream_name":"stdout","time":3526.18555397,"data":"      apple-splash-portrait-dark-750x1334.png\n"}
+,{"stream_name":"stdout","time":3526.185557699,"data":"      apple-touch-icon-180x180.png\n"}
+,{"stream_name":"stdout","time":3526.185561579,"data":"      build.json\n"}
+,{"stream_name":"stdout","time":3526.18556532,"data":"      config.json\n"}
+,{"stream_name":"stdout","time":3526.185569052,"data":"      favicon-dark.ico\n"}
+,{"stream_name":"stdout","time":3526.185572691,"data":"      favicon-dark.svg\n"}
+,{"stream_name":"stdout","time":3526.185576421,"data":"      favicon.ico\n"}
+,{"stream_name":"stdout","time":3526.185580174,"data":"      favicon.svg\n"}
+,{"stream_name":"stdout","time":3526.18558355,"data":"      index.html\n"}
+,{"stream_name":"stdout","time":3526.185587145,"data":"      manifest.webmanifest\n"}
+,{"stream_name":"stdout","time":3526.185590456,"data":"      maskable-icon-512x512.png\n"}
+,{"stream_name":"stdout","time":3526.185600976,"data":"      pwa-192x192.png\n"}
+,{"stream_name":"stdout","time":3526.185604627,"data":"      pwa-512x512.png\n"}
+,{"stream_name":"stdout","time":3526.185608215,"data":"      pwa-64x64.png\n"}
+,{"stream_name":"stdout","time":3526.185611706,"data":"      recommended-mcp/context7.png\n"}
+,{"stream_name":"stdout","time":3526.185615346,"data":"      recommended-mcp/exa.png\n"}
+,{"stream_name":"stdout","time":3526.185618982,"data":"      recommended-mcp/github-dark.png\n"}
+,{"stream_name":"stdout","time":3526.185622426,"data":"      recommended-mcp/github-light.png\n"}
+,{"stream_name":"stdout","time":3526.18562578,"data":"      recommended-mcp/huggingface.ico\n"}
+,{"stream_name":"stdout","time":3526.185629237,"data":"      service-worker.js\n"}
+,{"stream_name":"stdout","time":3526.185632883,"data":"      sw.js\n"}
+,{"stream_name":"stdout","time":3526.185636606,"data":"\n"}
+,{"stream_name":"stdout","time":3526.185640191,"data":"  UI: missing required asset(s):\n"}
+,{"stream_name":"stdout","time":3526.185644029,"data":"\n"}
+,{"stream_name":"stdout","time":3526.185647505,"data":"      bundle[hash].js\n"}
+,{"stream_name":"stdout","time":3526.185651179,"data":"      bundle[hash].css\n"}
+,{"stream_name":"stdout","time":3526.185654866,"data":"      workbox[hash].js\n"}
+,{"stream_name":"stdout","time":3526.185658652,"data":"\n"}
+,{"stream_name":"stdout","time":3526.185662099,"data":"  UI: hint: try cleaning your build directory:\n"}
+,{"stream_name":"stdout","time":3526.185665627,"data":"  /kaggle/working/llama.cpp/build/tools/ui/dist\n"}
+,{"stream_name":"stdout","time":3526.185669073,"data":"Call Stack (most recent call first):\n"}
+,{"stream_name":"stdout","time":3526.185672714,"data":"  /kaggle/working/llama.cpp/scripts/ui-assets.cmake:196 (ui_validate_assets)\n"}
+,{"stream_name":"stdout","time":3526.185676283,"data":"  /kaggle/working/llama.cpp/scripts/ui-assets.cmake:592 (emit_files)\n"}
+,{"stream_name":"stdout","time":3526.185679745,"data":"\n"}
+,{"stream_name":"stdout","time":3526.185683235,"data":"\n"}
+,{"stream_name":"stdout","time":3526.185692312,"data":"[278/351] Building CXX object common/CMakeFiles/llama-common.dir/jinja/runtime.cpp.o\n"}
+,{"stream_name":"stdout","time":3526.185696427,"data":"[279/351] Building CXX object common/CMakeFiles/llama-common.dir/jinja/caps.cpp.o\n"}
+,{"stream_name":"stdout","time":3526.18570046,"data":"[280/351] Building CXX object common/CMakeFiles/llama-common.dir/jinja/value.cpp.o\n"}
+,{"stream_name":"stdout","time":3526.185704001,"data":"ninja: build stopped: subcommand failed.\n"}
+,{"stream_name":"stdout","time":3526.185707636,"data":"\n"}
+,{"stream_name":"stdout","time":3526.185711019,"data":"STDERR \n"}
+,{"stream_name":"stderr","time":3526.413238551,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":3526.413892664,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":3526.413901847,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":3526.413908007,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":3526.413928908,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":3526.413938154,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":3526.413941142,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":3526.413943958,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":3526.413946804,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":3526.413980677,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":3526.413985993,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":3526.413990236,"data":"Exception encountered at \"In [4]\":\n"}
+,{"stream_name":"stderr","time":3526.413994729,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":3526.413998993,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":3526.414003401,"data":"/tmp/ipykernel_23/2551147512.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":3526.41400784,"data":"     25 if sh(cfg + \"-G Ninja\", check=False).returncode:\n"}
+,{"stream_name":"stderr","time":3526.414011998,"data":"     26     sh(f\"rm -rf {L}/build\", check=False); sh(cfg)\n"}
+,{"stream_name":"stderr","time":3526.414016459,"data":"---\u003e 27 sh(f\"cmake --build {L}/build -j $(nproc) --target llama-server\")\n"}
+,{"stream_name":"stderr","time":3526.414020675,"data":"     28 SERVER = sh(f\"find {L}/build -name llama-server -type f -perm -u+x | head -1\").stdout.strip()\n"}
+,{"stream_name":"stderr","time":3526.414028354,"data":"     29 info[\"llama_commit\"] = commit; info[\"server\"] = SERVER\n"}
+,{"stream_name":"stderr","time":3526.414032176,"data":"\n"}
+,{"stream_name":"stderr","time":3526.414035586,"data":"/tmp/ipykernel_23/2311489966.py in sh(cmd, check)\n"}
+,{"stream_name":"stderr","time":3526.414039191,"data":"      9     print(p.stdout[-3000:]);\n"}
+,{"stream_name":"stderr","time":3526.414042665,"data":"     10     if p.returncode: print(\"STDERR\", p.stderr[-3000:])\n"}
+,{"stream_name":"stderr","time":3526.414056802,"data":"---\u003e 11     if check and p.returncode: raise RuntimeError(cmd)\n"}
+,{"stream_name":"stderr","time":3526.414060575,"data":"     12     return p\n"}
+,{"stream_name":"stderr","time":3526.414065851,"data":"     13 q = sh(\"nvidia-smi --query-gpu=index,name,driver_version,compute_cap,power.limit --format=csv,noheader\").stdout\n"}
+,{"stream_name":"stderr","time":3526.414069852,"data":"\n"}
+,{"stream_name":"stderr","time":3526.414074904,"data":"RuntimeError: cmake --build /kaggle/working/llama.cpp/build -j $(nproc) --target llama-server\n"}
+,{"stream_name":"stderr","time":3526.414078645,"data":"\n"}
+,{"stream_name":"stderr","time":3528.730318509,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3528.730346823,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3528.878059163,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3528.878083699,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3529.642425355,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3529.716474113,"data":"[NbConvertApp] Writing 58932 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3532.234873435,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3532.773370339,"data":"[NbConvertApp] Writing 408326 bytes to __results__.html\n"}
+]

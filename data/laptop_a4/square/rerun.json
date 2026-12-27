@@ -1,0 +1,43 @@
+{
+ "started_utc": "2026-12-25T12:09:32Z",
+ "args": {
+  "out": "C:\\dev\\parttime-power-rep\\data\\laptop_a4\\square",
+  "Tu": 500.0,
+  "shift_ms": 58.8,
+  "skip_ms": 560.0,
+  "seed": 20261225
+ },
+ "burner": {
+  "cc": "86",
+  "sms": 16,
+  "blocks_per_sm": 6,
+  "blocks": 96,
+  "threads_per_block": 256
+ },
+ "C2_n": 10,
+ "D": {
+  "25": {
+   "delays": 8,
+   "delay_ms": 62.5,
+   "n_per_trial": [
+    200,
+    200,
+    200,
+    200
+   ],
+   "n_ref": 400
+  },
+  "100": {
+   "delays": 8,
+   "delay_ms": 62.5,
+   "n_per_trial": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "n_ref": 100
+  }
+ },
+ "finished_utc": "2026-12-25T12:13:30Z"
+}

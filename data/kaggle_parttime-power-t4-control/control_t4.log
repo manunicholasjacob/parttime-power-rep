@@ -1,0 +1,16 @@
+S350 {'idle_w': 51.92, 'idle_reading_w': 52.15, 'lvl3': 49.79, 'lvl20': 50.77, 'lvl3_ctr': 49.89, 'lvl20_ctr': 48.93, 'plateau': 65.83, 'plateau_ctr': 66.04, 'height3': 15.65, 'tu': 102.17, 'swing08': 39.15, 'rise90': 58.04, 'rate': 353.21, 'sm_idle': 1590.0, 'sm_off20': 1590.0, 'temp': 78.0, 'excluded_windows': 0, 'n_idle': 4, 'n_lvl3': 16, 'n_lvl20': 8}
+S50 {'idle_w': 32.72, 'idle_reading_w': 32.82, 'lvl3': 33.83, 'lvl20': 33.09, 'lvl3_ctr': 40.92, 'lvl20_ctr': 34.36, 'plateau': 65.88, 'plateau_ctr': 63.15, 'height3': 31.7, 'tu': 100.12, 'swing08': 42.32, 'rise90': 336.19, 'rate': 50.0, 'sm_idle': 585.0, 'sm_off20': 585.0, 'temp': 75.0, 'excluded_windows': 0, 'n_idle': 4, 'n_lvl3': 16, 'n_lvl20': 8}
+S10 {'idle_w': 31.72, 'idle_reading_w': 31.74, 'lvl3': 33.24, 'lvl20': 33.28, 'lvl3_ctr': 39.6, 'lvl20_ctr': 34.39, 'plateau': 66.2, 'plateau_ctr': 62.65, 'height3': 32.91, 'tu': nan, 'swing08': nan, 'rise90': 390.45, 'rate': 10.0, 'sm_idle': 585.0, 'sm_off20': 585.0, 'temp': 73.5, 'excluded_windows': 0, 'n_idle': 4, 'n_lvl3': 16, 'n_lvl20': 8}
+C0 {'idle_w': 31.99, 'idle_reading_w': nan, 'lvl3': nan, 'lvl20': nan, 'lvl3_ctr': 39.89, 'lvl20_ctr': 34.72, 'plateau': nan, 'plateau_ctr': 62.64, 'height3': nan, 'tu': nan, 'swing08': nan, 'rise90': nan, 'rate': nan, 'sm_idle': 585.0, 'sm_off20': 585.0, 'temp': 74.5, 'excluded_windows': 0, 'n_idle': 4, 'n_lvl3': 0, 'n_lvl20': 0}
+decode S50 {'abs16_med': 0.245, 'err16_med': -0.115, 'n16': 18, 'abs64_med': 0.049, 'ctr1024_med': 497.939, 'n1024': 3, 'rate_med': 50.0, 'excluded_visits': 0}
+decode S350 {'abs16_med': 0.199, 'err16_med': -0.112, 'n16': 18, 'abs64_med': 0.042, 'ctr1024_med': 515.224, 'n1024': 3, 'rate_med': 291.196, 'excluded_visits': 0}
+P1 {'S350_vs_C0': 0.6233, 'S50_vs_C0': 0.0229, 'S10_vs_C0': -0.0083, 'held': True}
+P2a {'S350_vs_S10': 0.5257, 'held': True}
+P2b {'S350_vs_S10': 0.4979, 'held': False}
+P3 {'S350_vs_S10': -0.0056, 'S350_vs_S50': -0.0007, 'held': True}
+P4 {'S350_vs_S10': -0.5245, 'held': False}
+P5 {'S350_vs_S50': 0.0205, 'held': True}
+P6 {'S50_vs_S350': 0.081, 'held': True}
+P7 {'diff_ms': -278.1523, 'held': False}
+P8 {'S50_minus_S350_points': 4.5654, 'held': True}
+P9 {'S350_vs_S50': 0.0347, 'held': False}

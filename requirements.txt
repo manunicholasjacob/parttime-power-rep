@@ -1,0 +1,7 @@
+# Harness (laptop run used Python 3.11.4 with these; Kaggle used its image's numpy and pip-installed nvidia-ml-py)
+nvidia-ml-py==13.610.43
+numpy==1.26.4
+# Analysis and figures (Python 3.14)
+# numpy==2.5.1
+scipy==1.18.0
+matplotlib==3.11.1

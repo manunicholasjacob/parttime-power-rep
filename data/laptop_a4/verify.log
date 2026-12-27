@@ -1,0 +1,4 @@
+D100 rerun gp err pass1 -0.0532 pass2 -0.0532; cv pass1 0.0395 pass2 0.0395
+q15 16 block pass1 [-0.026, -0.024, 0.01, 0.017] pass2 [np.float64(-0.026), np.float64(-0.024), np.float64(0.01), np.float64(0.017)] mJ/tok pass1 404.8 pass2 404.8
+q3 16 block pass1 [-0.011, 0.004, -0.0, -0.005] pass2 [np.float64(-0.011), np.float64(0.004), np.float64(-0.0), np.float64(-0.005)] mJ/tok pass1 653.4 pass2 653.4
+q3 64 block pass1 [-0.002, 0.007, -0.012, 0.01] pass2 [np.float64(-0.002), np.float64(0.007), np.float64(-0.012), np.float64(0.01)] mJ/tok pass1 675.5 pass2 675.5

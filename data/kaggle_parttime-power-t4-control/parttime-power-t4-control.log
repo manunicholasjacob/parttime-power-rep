@@ -1,0 +1,205 @@
+[{"stream_name":"stderr","time":7.295613666,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.295652424,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.252015254,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.252059229,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.252065556,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.252069527,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.886740164999999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.886774189,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.886777803,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.886780326,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.070761152,"data":"0, Tesla T4, 580.178.04, 7.5, 70.00 W\n"}
+,{"stream_name":"stdout","time":10.070788446,"data":"1, Tesla T4, 580.178.04, 7.5, 70.00 W\n"}
+,{"stream_name":"stdout","time":10.070795121,"data":"\n"}
+,{"stream_name":"stdout","time":10.070803004,"data":"device gate passed: Tesla T4\n"}
+,{"stream_name":"stdout","time":13.097919277,"data":"\n"}
+,{"stream_name":"stdout","time":13.097949868,"data":"pynvml ok\n"}
+,{"stream_name":"stdout","time":2186.107772043,"data":"block 0 S10 done\n"}
+,{"stream_name":"stdout","time":2186.107839657,"data":"block 0 S50 done\n"}
+,{"stream_name":"stdout","time":2186.107848002,"data":"block 0 C0 done\n"}
+,{"stream_name":"stdout","time":2186.10785261,"data":"block 0 S350 done\n"}
+,{"stream_name":"stdout","time":2186.107857815,"data":"block 1 S10 done\n"}
+,{"stream_name":"stdout","time":2186.107862357,"data":"block 1 S50 done\n"}
+,{"stream_name":"stdout","time":2186.107866674,"data":"block 1 C0 done\n"}
+,{"stream_name":"stdout","time":2186.107870672,"data":"block 1 S350 done\n"}
+,{"stream_name":"stdout","time":2186.107874977,"data":"block 2 S10 done\n"}
+,{"stream_name":"stdout","time":2186.107879147,"data":"block 2 S350 done\n"}
+,{"stream_name":"stdout","time":2186.107883561,"data":"block 2 S50 done\n"}
+,{"stream_name":"stdout","time":2186.10788768,"data":"block 2 C0 done\n"}
+,{"stream_name":"stdout","time":2186.107892086,"data":"block 3 S350 done\n"}
+,{"stream_name":"stdout","time":2186.107896094,"data":"block 3 C0 done\n"}
+,{"stream_name":"stdout","time":2186.107901007,"data":"block 3 S10 done\n"}
+,{"stream_name":"stdout","time":2186.10790525,"data":"block 3 S50 done\n"}
+,{"stream_name":"stdout","time":2186.107909431,"data":"control square done\n"}
+,{"stream_name":"stdout","time":2186.107913683,"data":"\n"}
+,{"stream_name":"stdout","time":2186.107917929,"data":"\n"}
+,{"stream_name":"stdout","time":2186.30528924,"data":"7.5\n"}
+,{"stream_name":"stdout","time":2186.305337575,"data":"7.5\n"}
+,{"stream_name":"stdout","time":2186.30534445,"data":"\n"}
+,{"stream_name":"stdout","time":2198.371265686,"data":"\n"}
+,{"stream_name":"stdout","time":2202.046796168,"data":"\n"}
+,{"stream_name":"stdout","time":2202.046842048,"data":"a4d880fd5c7f88713ded6db9f0111893bd78afa6\n"}
+,{"stream_name":"stdout","time":2202.04684901,"data":"\n"}
+,{"stream_name":"stdout","time":2222.524184105,"data":"/usr/local/nvidia/lib64/libcuda.so.1\n"}
+,{"stream_name":"stdout","time":2222.524228998,"data":"/usr/local/nvidia/lib64/libcuda.so.580.178.04\n"}
+,{"stream_name":"stdout","time":2222.524235519,"data":"/usr/local/nvidia/lib64/libcuda.so\n"}
+,{"stream_name":"stdout","time":2222.524241046,"data":"/usr/local/cuda-13.0/compat/libcuda.so.580.126.20\n"}
+,{"stream_name":"stdout","time":2222.524245877,"data":"/usr/local/cuda-13.0/compat/libcuda.so.1\n"}
+,{"stream_name":"stdout","time":2222.524251071,"data":"/usr/local/cuda-13.0/compat/libcuda.so\n"}
+,{"stream_name":"stdout","time":2222.524256104,"data":"\n"}
+,{"stream_name":"stdout","time":2222.52426026,"data":"\n"}
+,{"stream_name":"stdout","time":2222.524264329,"data":"STDERR ln: failed to create symbolic link '/usr/local/cuda/lib64/stubs/libcuda.so': Read-only file system\n"}
+,{"stream_name":"stdout","time":2222.524268692,"data":"\n"}
+,{"stream_name":"stdout","time":2222.524272665,"data":"\n"}
+,{"stream_name":"stdout","time":2222.524276677,"data":"STDERR ln: failed to create symbolic link '/usr/local/cuda/targets/x86_64-linux/lib/stubs/libcuda.so': Read-only file system\n"}
+,{"stream_name":"stdout","time":2222.52428108,"data":"\n"}
+,{"stream_name":"stdout","time":2228.441760229,"data":"-- The C compiler identification is GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":2228.441791071,"data":"-- The CXX compiler identification is GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":2228.441796291,"data":"-- Detecting C compiler ABI info\n"}
+,{"stream_name":"stdout","time":2228.441800485,"data":"-- Detecting C compiler ABI info - done\n"}
+,{"stream_name":"stdout","time":2228.441804751,"data":"-- Check for working C compiler: /usr/bin/cc - skipped\n"}
+,{"stream_name":"stdout","time":2228.441842055,"data":"-- Detecting C compile features\n"}
+,{"stream_name":"stdout","time":2228.441849055,"data":"-- Detecting C compile features - done\n"}
+,{"stream_name":"stdout","time":2228.441855005,"data":"-- Detecting CXX compiler ABI info\n"}
+,{"stream_name":"stdout","time":2228.441859986,"data":"-- Detecting CXX compiler ABI info - done\n"}
+,{"stream_name":"stdout","time":2228.441865467,"data":"-- Check for working CXX compiler: /usr/bin/c++ - skipped\n"}
+,{"stream_name":"stdout","time":2228.441870458,"data":"-- Detecting CXX compile features\n"}
+,{"stream_name":"stdout","time":2228.441875157,"data":"-- Detecting CXX compile features - done\n"}
+,{"stream_name":"stdout","time":2228.441880228,"data":"-- llama.cpp version: 0.5.0-dev\n"}
+,{"stream_name":"stdout","time":2228.44188535,"data":"-- Found Git: /usr/bin/git (found version \"2.43.0\")\n"}
+,{"stream_name":"stdout","time":2228.441890302,"data":"-- The ASM compiler identification is GNU\n"}
+,{"stream_name":"stdout","time":2228.441895143,"data":"-- Found assembler: /usr/bin/cc\n"}
+,{"stream_name":"stdout","time":2228.441899822,"data":"-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n"}
+,{"stream_name":"stdout","time":2228.441904575,"data":"-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n"}
+,{"stream_name":"stdout","time":2228.441909462,"data":"-- Found Threads: TRUE\n"}
+,{"stream_name":"stdout","time":2228.441914395,"data":"-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF\n"}
+,{"stream_name":"stdout","time":2228.441919634,"data":"-- CMAKE_SYSTEM_PROCESSOR: x86_64\n"}
+,{"stream_name":"stdout","time":2228.441936764,"data":"-- GGML_SYSTEM_ARCH: x86\n"}
+,{"stream_name":"stdout","time":2228.441940806,"data":"-- Found OpenMP_C: -fopenmp (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":2228.441944801,"data":"-- Found OpenMP_CXX: -fopenmp (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":2228.441948847,"data":"-- Found OpenMP: TRUE (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":2228.441953023,"data":"-- Including CPU backend\n"}
+,{"stream_name":"stdout","time":2228.441956676,"data":"-- x86 detected\n"}
+,{"stream_name":"stdout","time":2228.441960437,"data":"-- Adding CPU backend variant ggml-cpu: -march=native \n"}
+,{"stream_name":"stdout","time":2228.441976286,"data":"-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include;/usr/local/cuda/targets/x86_64-linux/include/cccl (found version \"13.0.88\")\n"}
+,{"stream_name":"stdout","time":2228.441980616,"data":"-- CUDA Toolkit found\n"}
+,{"stream_name":"stdout","time":2228.441984144,"data":"-- The CUDA compiler identification is NVIDIA 13.0.88 with host compiler GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":2228.441988243,"data":"-- Detecting CUDA compiler ABI info\n"}
+,{"stream_name":"stdout","time":2228.441992168,"data":"-- Detecting CUDA compiler ABI info - done\n"}
+,{"stream_name":"stdout","time":2228.441996249,"data":"-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped\n"}
+,{"stream_name":"stdout","time":2228.442000047,"data":"-- Detecting CUDA compile features\n"}
+,{"stream_name":"stdout","time":2228.442003827,"data":"-- Detecting CUDA compile features - done\n"}
+,{"stream_name":"stdout","time":2228.442007389,"data":"-- Using CMAKE_CUDA_ARCHITECTURES=75 CMAKE_CUDA_ARCHITECTURES_NATIVE=75-real\n"}
+,{"stream_name":"stdout","time":2228.442011223,"data":"-- FlashAttention K-V type combinations: f16-f16;q4_0-q4_0;q8_0-q8_0;bf16-bf16\n"}
+,{"stream_name":"stdout","time":2228.442014892,"data":"-- Found NCCL: /usr/lib/x86_64-linux-gnu/libnccl.so\n"}
+,{"stream_name":"stdout","time":2228.442018295,"data":"-- CUDA host compiler is GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":2228.442021725,"data":"-- Including CUDA backend\n"}
+,{"stream_name":"stdout","time":2228.442025222,"data":"-- ggml version: 0.25.3\n"}
+,{"stream_name":"stdout","time":2228.442028661,"data":"-- ggml commit:  a4d880f\n"}
+,{"stream_name":"stdout","time":2228.442033942,"data":"-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version \"3.0.13\")\n"}
+,{"stream_name":"stdout","time":2228.442037756,"data":"-- Performing Test OPENSSL_VERSION_SUPPORTED\n"}
+,{"stream_name":"stdout","time":2228.442041406,"data":"-- Performing Test OPENSSL_VERSION_SUPPORTED - Success\n"}
+,{"stream_name":"stdout","time":2228.442045007,"data":"-- OpenSSL found: 3.0.13\n"}
+,{"stream_name":"stdout","time":2228.44204853,"data":"-- Generating embedded license file for target: llama-app\n"}
+,{"stream_name":"stdout","time":2228.442052169,"data":"-- Configuring done (5.0s)\n"}
+,{"stream_name":"stdout","time":2228.442055761,"data":"-- Generating done (0.5s)\n"}
+,{"stream_name":"stdout","time":2228.442059345,"data":"-- Build files have been written to: /kaggle/working/llama.cpp/build\n"}
+,{"stream_name":"stdout","time":2228.442063063,"data":"\n"}
+,{"stream_name":"stdout","time":3778.358231772,"data":"316/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3a.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358275727,"data":"[317/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/mimo-audio.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358281057,"data":"[318/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3tts-spkenc.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358295339,"data":"[319/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pockettts-seanet.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358299255,"data":"[320/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pockettts-spkenc.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358302907,"data":"[321/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3tts-gen.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358306493,"data":"[322/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pockettts-gen.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358310082,"data":"[323/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/step3vl.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358313685,"data":"[324/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/siglip.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358317216,"data":"[325/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/whisper-enc.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358320797,"data":"[326/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/deepseekocr2.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358324339,"data":"[327/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/deepseekocr.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358327923,"data":"[328/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/mobilenetv5.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358331522,"data":"[329/351] Linking CXX static library common/libllama-common.a\n"}
+,{"stream_name":"stdout","time":3778.358335074,"data":"[330/351] Building CXX object tools/ui/CMakeFiles/llama-ui.dir/ui.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358338616,"data":"[331/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/youtuvl.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358342179,"data":"[332/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/yasa2.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358345746,"data":"[333/351] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/parakeet.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358349339,"data":"[334/351] Building CXX object tools/server/CMakeFiles/server-context.dir/server-chat.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358352901,"data":"[335/351] Building CXX object tools/server/CMakeFiles/server-context.dir/server-queue.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358356506,"data":"[336/351] Building CXX object tools/server/CMakeFiles/server-context.dir/server-common.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358360081,"data":"[337/351] Building CXX object tools/server/CMakeFiles/server-context.dir/server-task.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358363644,"data":"[338/351] Building CXX object tools/server/CMakeFiles/server-context.dir/server-stream.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.35837135,"data":"[339/351] Building CXX object tools/server/CMakeFiles/server-context.dir/server-mcp.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358375054,"data":"[340/351] Linking CXX static library tools/mtmd/libmtmd.a\n"}
+,{"stream_name":"stdout","time":3778.358378589,"data":"[341/351] Linking CXX static library tools/ui/libllama-ui.a\n"}
+,{"stream_name":"stdout","time":3778.358382077,"data":"[342/351] Building CXX object tools/server/CMakeFiles/server-context.dir/server-schema.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358385652,"data":"[343/351] Building CXX object tools/server/CMakeFiles/server-context.dir/server-context.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358389182,"data":"[344/351] Building CXX object tools/server/CMakeFiles/server-context.dir/server-tools.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358392821,"data":"[345/351] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358399512,"data":"[346/351] Linking CXX static library tools/server/libserver-context.a\n"}
+,{"stream_name":"stdout","time":3778.358403167,"data":"[347/351] Building CXX object tools/server/CMakeFiles/llama-server.dir/main.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358406709,"data":"[348/351] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-http.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358414121,"data":"[349/351] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-models.cpp.o\n"}
+,{"stream_name":"stdout","time":3778.358417745,"data":"[350/351] Linking CXX static library tools/server/libllama-server-impl.a\n"}
+,{"stream_name":"stdout","time":3778.358421312,"data":"[351/351] Linking CXX executable bin/llama-server\n"}
+,{"stream_name":"stdout","time":3778.358424822,"data":"\n"}
+,{"stream_name":"stdout","time":3778.358428129,"data":"/kaggle/working/llama.cpp/build/bin/llama-server\n"}
+,{"stream_name":"stdout","time":3778.358431656,"data":"\n"}
+,{"stream_name":"stderr","time":3779.105539972,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":3779.105566223,"data":"\n"}
+,{"stream_name":"stderr","time":3779.105570667,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":4078.228306467,"data":"decode block 0 S50 done\n"}
+,{"stream_name":"stdout","time":4078.228350541,"data":"decode block 0 S350 done\n"}
+,{"stream_name":"stdout","time":4078.228356315,"data":"decode block 1 S50 done\n"}
+,{"stream_name":"stdout","time":4078.228360574,"data":"decode block 1 S350 done\n"}
+,{"stream_name":"stdout","time":4078.228364702,"data":"decode block 2 S350 done\n"}
+,{"stream_name":"stdout","time":4078.228368695,"data":"decode block 2 S50 done\n"}
+,{"stream_name":"stdout","time":4078.228372875,"data":"control decode done\n"}
+,{"stream_name":"stdout","time":4078.228376913,"data":"\n"}
+,{"stream_name":"stdout","time":4078.228380883,"data":"\n"}
+,{"stream_name":"stdout","time":4078.228384839,"data":"\n"}
+,{"stream_name":"stdout","time":4078.228390435,"data":"-rw-r--r-- 1 root root  258 Dec 27 16:06 /kaggle/working/out/session.json\n"}
+,{"stream_name":"stdout","time":4078.228398282,"data":"\n"}
+,{"stream_name":"stdout","time":4078.228416172,"data":"/kaggle/working/out/decode:\n"}
+,{"stream_name":"stdout","time":4078.228421085,"data":"total 444\n"}
+,{"stream_name":"stdout","time":4078.22842574,"data":"drwxr-xr-x 2 root root   4096 Dec 27 16:06 .\n"}
+,{"stream_name":"stdout","time":4078.228430632,"data":"drwxr-xr-x 4 root root   4096 Dec 27 16:01 ..\n"}
+,{"stream_name":"stdout","time":4078.22843533,"data":"-rw-r--r-- 1 root root 145788 Dec 27 16:06 control_decode.json\n"}
+,{"stream_name":"stdout","time":4078.22844016,"data":"-rw-r--r-- 1 root root  59453 Dec 27 16:03 dvisit_0_S350.npz\n"}
+,{"stream_name":"stdout","time":4078.228445025,"data":"-rw-r--r-- 1 root root  14002 Dec 27 16:02 dvisit_0_S50.npz\n"}
+,{"stream_name":"stdout","time":4078.228450153,"data":"-rw-r--r-- 1 root root  64564 Dec 27 16:04 dvisit_1_S350.npz\n"}
+,{"stream_name":"stdout","time":4078.228455025,"data":"-rw-r--r-- 1 root root  15115 Dec 27 16:04 dvisit_1_S50.npz\n"}
+,{"stream_name":"stdout","time":4078.228460126,"data":"-rw-r--r-- 1 root root  63952 Dec 27 16:05 dvisit_2_S350.npz\n"}
+,{"stream_name":"stdout","time":4078.228464888,"data":"-rw-r--r-- 1 root root  14664 Dec 27 16:06 dvisit_2_S50.npz\n"}
+,{"stream_name":"stdout","time":4078.228477942,"data":"-rw-r--r-- 1 root root  51742 Dec 27 16:06 server.log\n"}
+,{"stream_name":"stdout","time":4078.228481544,"data":"\n"}
+,{"stream_name":"stdout","time":4078.228484639,"data":"/kaggle/working/out/square:\n"}
+,{"stream_name":"stdout","time":4078.228487929,"data":"total 1680\n"}
+,{"stream_name":"stdout","time":4078.228491123,"data":"drwxr-xr-x 2 root root   4096 Dec 27 15:35 .\n"}
+,{"stream_name":"stdout","time":4078.228494447,"data":"drwxr-xr-x 4 root root   4096 Dec 27 16:01 ..\n"}
+,{"stream_name":"stdout","time":4078.228497807,"data":"-rw-r--r-- 1 root root 119423 Dec 27 15:35 control.json\n"}
+,{"stream_name":"stdout","time":4078.2285011,"data":"-rw-r--r-- 1 root root   2449 Dec 27 15:05 visit_0_C0.npz\n"}
+,{"stream_name":"stdout","time":4078.228504349,"data":"-rw-r--r-- 1 root root  11787 Dec 27 15:00 visit_0_S10.npz\n"}
+,{"stream_name":"stdout","time":4078.228507743,"data":"-rw-r--r-- 1 root root 314130 Dec 27 15:07 visit_0_S350.npz\n"}
+,{"stream_name":"stdout","time":4078.228511061,"data":"-rw-r--r-- 1 root root  63060 Dec 27 15:03 visit_0_S50.npz\n"}
+,{"stream_name":"stdout","time":4078.22851954,"data":"-rw-r--r-- 1 root root   2429 Dec 27 15:14 visit_1_C0.npz\n"}
+,{"stream_name":"stdout","time":4078.228522382,"data":"-rw-r--r-- 1 root root  11676 Dec 27 15:09 visit_1_S10.npz\n"}
+,{"stream_name":"stdout","time":4078.228524663,"data":"-rw-r--r-- 1 root root 314326 Dec 27 15:16 visit_1_S350.npz\n"}
+,{"stream_name":"stdout","time":4078.228526839,"data":"-rw-r--r-- 1 root root  63224 Dec 27 15:12 visit_1_S50.npz\n"}
+,{"stream_name":"stdout","time":4078.228529087,"data":"-rw-r--r-- 1 root root   2422 Dec 27 15:25 visit_2_C0.npz\n"}
+,{"stream_name":"stdout","time":4078.228531254,"data":"-rw-r--r-- 1 root root  11691 Dec 27 15:18 visit_2_S10.npz\n"}
+,{"stream_name":"stdout","time":4078.228533515,"data":"-rw-r--r-- 1 root root 314060 Dec 27 15:21 visit_2_S350.npz\n"}
+,{"stream_name":"stdout","time":4078.228535786,"data":"-rw-r--r-- 1 root root  63165 Dec 27 15:24 visit_2_S50.npz\n"}
+,{"stream_name":"stdout","time":4078.228537965,"data":"-rw-r--r-- 1 root root   2429 Dec 27 15:30 visit_3_C0.npz\n"}
+,{"stream_name":"stdout","time":4078.22854027,"data":"-rw-r--r-- 1 root root  11746 Dec 27 15:32 visit_3_S10.npz\n"}
+,{"stream_name":"stdout","time":4078.228542486,"data":"-rw-r--r-- 1 root root 315244 Dec 27 15:28 visit_3_S350.npz\n"}
+,{"stream_name":"stdout","time":4078.228544689,"data":"-rw-r--r-- 1 root root  63204 Dec 27 15:35 visit_3_S50.npz\n"}
+,{"stream_name":"stdout","time":4078.228546957,"data":"\n"}
+,{"stream_name":"stderr","time":4080.889177502,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4080.889207013,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4081.063851021,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4081.06387655,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4081.81613892,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4081.895975174,"data":"[NbConvertApp] Writing 97996 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4084.433640309,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4084.979880746,"data":"[NbConvertApp] Writing 469906 bytes to __results__.html\n"}
+]

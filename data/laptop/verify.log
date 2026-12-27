@@ -1,0 +1,24 @@
+E q15 N=1024 inst median |err| vs ctr           0.0066643    0.0066643 OK
+E q15 ctr mJ/token at 1024                         394.95       394.95 OK
+E q3 N=16 inst median |err| vs ctr                0.34347      0.34347 OK
+E q3 N=1024 inst median |err| vs ctr            0.0061673    0.0061673 OK
+E q3 ctr mJ/token at 1024                          667.84       667.84 OK
+ALL OK
+--- window and rise second pass ---
+E q3 ctr mJ/token at 1024                          667.84       667.84 OK
+B f=0.667 run0 W (ms, coarse grid)                   87.5           80 OK
+B f=0.667 run0 d (ms, coarse grid)                  397.5          400 OK
+B f=0.750 run0 W (ms, coarse grid)                  147.5          155 OK
+B f=0.750 run0 d (ms, coarse grid)                    2.5            0 OK
+B f=0.800 run0 W (ms, coarse grid)                  187.5          180 OK
+B f=0.800 run0 d (ms, coarse grid)                    370          375 OK
+B f=1.200 run0 W (ms, coarse grid)                     60           55 OK
+B f=1.200 run0 d (ms, coarse grid)                   72.5           75 OK
+B f=1.250 run0 W (ms, coarse grid)                   82.5           55 OK
+B f=1.250 run0 d (ms, coarse grid)                   32.5           50 OK
+B f=1.333 run0 W (ms, coarse grid)                   82.5           55 OK
+B f=1.333 run0 d (ms, coarse grid)                   22.5           25 OK
+C rise90 median (ms)                               560.06       560.06 OK
+ALL OK (incl. window)
+
+[exited with code 0]

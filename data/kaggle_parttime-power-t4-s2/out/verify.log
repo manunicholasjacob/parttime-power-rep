@@ -1,0 +1,34 @@
+A1 update period (ms)                              101.01       101.01 OK
+D25 counter-free reference (mJ)                    1673.1       1673.1 OK
+D25 counter reference (mJ)                         1677.3       1677.3 OK
+D25 naive median |err|                             0.2388       0.2388 OK
+D25 good-practice err                           -0.015474    -0.015474 OK
+D25 good-practice CV                             0.004874     0.004874 OK
+D100 counter-free reference (mJ)                   6585.9       6585.9 OK
+D100 counter reference (mJ)                        6598.8       6598.8 OK
+D100 naive median |err|                           0.21209      0.21209 OK
+D100 good-practice err                         0.00073732   0.00073732 OK
+D100 good-practice CV                           0.0080765    0.0080765 OK
+E q15 N=16 inst median |err| vs ctr               0.25997      0.25997 OK
+E q15 N=1024 inst median |err| vs ctr           0.0043285    0.0043285 OK
+E q15 ctr mJ/token at 1024                         499.97       499.97 OK
+E q3 N=16 inst median |err| vs ctr               0.072519     0.072519 OK
+E q3 N=1024 inst median |err| vs ctr            0.0025588    0.0025588 OK
+E q3 ctr mJ/token at 1024                          1059.7       1059.7 OK
+ALL OK
+--- window and rise second pass ---
+E q3 ctr mJ/token at 1024                          1059.7       1059.7 OK
+B f=0.667 run0 W (ms, coarse grid)                     16           16 OK
+B f=0.667 run0 d (ms, coarse grid)                      0            0 OK
+B f=0.750 run0 W (ms, coarse grid)                   20.5           26 OK
+B f=0.750 run0 d (ms, coarse grid)                     72           70 OK
+B f=0.800 run0 W (ms, coarse grid)                     20           21 OK
+B f=0.800 run0 d (ms, coarse grid)                   79.5           80 OK
+B f=1.200 run0 W (ms, coarse grid)                   40.5           46 OK
+B f=1.200 run0 d (ms, coarse grid)                    103          100 OK
+B f=1.250 run0 W (ms, coarse grid)                     12           11 OK
+B f=1.250 run0 d (ms, coarse grid)                      0            0 OK
+B f=1.333 run0 W (ms, coarse grid)                     79           76 OK
+B f=1.333 run0 d (ms, coarse grid)                   94.5           95 OK
+C rise90 median (ms)                               66.464       66.464 OK
+ALL OK (incl. window)

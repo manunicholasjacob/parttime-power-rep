@@ -1,0 +1,6 @@
+S10 {'idle': 31.72, 'lvl3': 33.24, 'lvl20': 33.28, 'plateau': 66.2, 'tu': None, 'swing': None} {'idle': 4, 'lvl3': 16, 'lvl20': 8, 'plateau': 24, 'tu': 0, 'swing': 0}
+S50 {'idle': 32.72, 'lvl3': 33.83, 'lvl20': 33.09, 'plateau': 65.88, 'tu': 100.12, 'swing': 42.32} {'idle': 4, 'lvl3': 16, 'lvl20': 8, 'plateau': 24, 'tu': 4, 'swing': 8}
+C0 {'idle': 31.99, 'lvl3': None, 'lvl20': None, 'plateau': None, 'tu': None, 'swing': None} {'idle': 4, 'lvl3': 0, 'lvl20': 0, 'plateau': 0, 'tu': 0, 'swing': 0}
+S350 {'idle': 51.92, 'lvl3': 49.79, 'lvl20': 50.77, 'plateau': 65.83, 'tu': 102.17, 'swing': 39.15} {'idle': 4, 'lvl3': 16, 'lvl20': 8, 'plateau': 24, 'tu': 4, 'swing': 8}
+decode S50 abs16 median 0.2448 ctr1024 median 497.94 18 3
+decode S350 abs16 median 0.1991 ctr1024 median 515.22 18 3

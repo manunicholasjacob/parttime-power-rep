@@ -1,0 +1,135 @@
+{
+ "TS": {
+  "verdicts": {
+   "R2": {
+    "fit": "bounded per-run fit (amendment A4)",
+    "criteria": [
+     true,
+     false
+    ],
+    "verdict": "PARTIAL"
+   },
+   "R2_registered": {
+    "fit": "free-amplitude fit (as registered)",
+    "coverage": 1.0,
+    "criteria": [
+     true,
+     true
+    ],
+    "verdict": "PASS"
+   },
+   "R5": {
+    "rise90_ms": 66.46372,
+    "limit_ms": 135.50700999999998,
+    "verdict": "PASS"
+   },
+   "R4": {
+    "parts": [
+     {
+      "D": "25",
+      "accuracy_ok": true,
+      "spread_ok": true,
+      "naive_worse": true
+     },
+     {
+      "D": "100",
+      "accuracy_ok": true,
+      "spread_ok": false,
+      "naive_worse": true
+     }
+    ],
+    "criteria": [
+     true,
+     false,
+     true
+    ],
+    "verdict": "PARTIAL"
+   }
+  }
+ },
+ "TF": {
+  "verdicts": {
+   "R2": {
+    "fit": "bounded per-run fit (amendment A4)",
+    "criteria": [
+     true,
+     false
+    ],
+    "verdict": "PARTIAL"
+   },
+   "R5": {
+    "rise90_ms": 53.257058,
+    "limit_ms": 146.1610715,
+    "verdict": "PASS"
+   },
+   "R4": {
+    "parts": [
+     {
+      "D": "25",
+      "accuracy_ok": true,
+      "spread_ok": true,
+      "naive_worse": true
+     },
+     {
+      "D": "100",
+      "accuracy_ok": true,
+      "spread_ok": true,
+      "naive_worse": true
+     }
+    ],
+    "criteria": [
+     true,
+     true,
+     true
+    ],
+    "verdict": "PASS"
+   }
+  }
+ },
+ "LA": {
+  "verdicts": {
+   "R3a": {
+    "rise10_90_s": 0.5003610000000001,
+    "ramp_r2": 3.816904573017421e-05,
+    "criteria": [
+     false,
+     false
+    ],
+    "verdict": "FAIL"
+   },
+   "R3b": {
+    "Tu_ms": 500.06525,
+    "W_ms": 105.0,
+    "H100": true,
+    "H1s": false,
+    "criteria": [
+     false,
+     true
+    ],
+    "verdict": "PARTIAL"
+   },
+   "R4": {
+    "parts": [
+     {
+      "D": "25",
+      "accuracy_ok": false,
+      "spread_ok": true,
+      "naive_worse": true
+     },
+     {
+      "D": "100",
+      "accuracy_ok": false,
+      "spread_ok": true,
+      "naive_worse": true
+     }
+    ],
+    "criteria": [
+     false,
+     true,
+     true
+    ],
+    "verdict": "PARTIAL"
+   }
+  }
+ }
+}

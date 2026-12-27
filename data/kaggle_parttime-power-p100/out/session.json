@@ -1,0 +1,6 @@
+{
+ "expect": "P100",
+ "nvidia_smi": "0, Tesla T4, 580.178.04, 7.5, 70.00 W\n1, Tesla T4, 580.178.04, 7.5, 70.00 W\n",
+ "utc": "2026-12-24T23:16:57Z",
+ "aborted": "wrong device: got 'Tesla T4', wanted 'P100'; nothing measured"
+}

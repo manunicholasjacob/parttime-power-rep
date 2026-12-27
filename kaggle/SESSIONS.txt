@@ -1,0 +1,10 @@
+Kaggle submissions and the first poll that saw each one finished (UTC)
+2026-12-24T22:07:53Z  parttime-power-t4  submitted
+2026-12-24T23:11:59Z  parttime-power-t4  finished, status ERROR
+2026-12-24T23:16:47Z  parttime-power-p100  submitted
+2026-12-24T23:18:49Z  parttime-power-p100  finished, status ERROR
+2026-12-25T02:53:09Z  parttime-power-t4-decode  submitted
+2026-12-25T02:57:50Z  parttime-power-t4-s2  submitted
+2026-12-25T02:59:14Z  parttime-power-t4-s2  submitted
+2026-12-25T03:31:07Z  parttime-power-t4-decode  finished, status COMPLETE
+2026-12-25T04:11:50Z  parttime-power-t4-s2  finished, status COMPLETE
